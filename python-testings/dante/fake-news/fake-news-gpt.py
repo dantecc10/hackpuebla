@@ -60,5 +60,5 @@ def predict_news(text):
     return 'Fake' if pred < 0.5 else 'Real'
 
 # Ejemplo de uso
-news = "Nicolas Maduro "
+news = "Pizza is hated by all the world"
 print(predict_news(news))
